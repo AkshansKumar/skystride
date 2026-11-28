@@ -1,0 +1,6 @@
+{
+  "name": "SKYSTRIDE — Endless 3D Parkour",
+  "description": "Fast-paced infinite first-person 3D rooftop parkour game with mobile joystick & action controls, PC mouse/keyboard support, fullscreen mode, and a persistent global high-score leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "run-1795896051203-1je3ig",
+    "playerName": "AK",
+    "score": 103728,
+    "distance": 1793,
+    "maxCombo": 8,
+    "peakSpeed": 44.4,
+    "device": "mobile",
+    "createdAt": "2026-11-28T20:00:51.203Z"
+  },
+  {
+    "id": "run-1795895571071-fhph2f",
+    "playerName": "AK",
+    "score": 91689,
+    "distance": 1496,
+    "maxCombo": 8,
+    "peakSpeed": 44.3,
+    "device": "mobile",
+    "createdAt": "2026-11-28T19:52:51.071Z"
+  },
+  {
+    "id": "seed-1",
+    "playerName": "KAI_RUNNER",
+    "score": 18450,
+    "distance": 612,
+    "maxCombo": 8,
+    "peakSpeed": 31.4,
+    "device": "desktop",
+    "createdAt": "2026-11-25T14:22:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "playerName": "SORA_V",
+    "score": 14280,
+    "distance": 495,
+    "maxCombo": 7,
+    "peakSpeed": 29.8,
+    "device": "mobile",
+    "createdAt": "2026-11-26T09:15:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "playerName": "VEX_STRIDE",
+    "score": 11640,
+    "distance": 418,
+    "maxCombo": 6,
+    "peakSpeed": 28.5,
+    "device": "desktop",
+    "createdAt": "2026-11-26T18:40:00.000Z"
+  },
+  {
+    "id": "seed-4",
+    "playerName": "MIRAE",
+    "score": 8920,
+    "distance": 334,
+    "maxCombo": 5,
+    "peakSpeed": 26.9,
+    "device": "mobile",
+    "createdAt": "2026-11-27T06:05:00.000Z"
+  },
+  {
+    "id": "seed-5",
+    "playerName": "ZENITH_09",
+    "score": 6410,
+    "distance": 256,
+    "maxCombo": 4,
+    "peakSpeed": 25.1,
+    "device": "desktop",
+    "createdAt": "2026-11-27T16:30:00.000Z"
+  },
+  {
+    "id": "seed-6",
+    "playerName": "ECHO_JUMP",
+    "score": 4150,
+    "distance": 178,
+    "maxCombo": 3,
+    "peakSpeed": 22.8,
+    "device": "mobile",
+    "createdAt": "2026-11-27T21:10:00.000Z"
+  },
+  {
+    "id": "run-1795894007682-r8oes4",
+    "playerName": "AK",
+    "score": 1919,
+    "distance": 77,
+    "maxCombo": 3,
+    "peakSpeed": 17.6,
+    "device": "mobile",
+    "createdAt": "2026-11-28T19:26:47.682Z"
+  }
+]

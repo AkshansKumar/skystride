@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Archivo Black', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --pop-white: #ffffff;
+    --pop-paper: #fffdf5;
+    --pop-yellow: #ffe135;
+    --pop-red: #e62429;
+    --pop-ink: #111111;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    touch-action: none;
+    overscroll-behavior: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Minimalist Pop-Art / Comic Ink Borders & Hard Offset Shadows */
+.pop-panel {
+  background: var(--pop-white);
+  color: var(--pop-ink);
+  border: 3px solid var(--pop-ink);
+  box-shadow: 6px 6px 0 var(--pop-ink);
+}
+
+.pop-box {
+  background: var(--pop-white);
+  color: var(--pop-ink);
+  border: 2.5px solid var(--pop-ink);
+  box-shadow: 4px 4px 0 var(--pop-ink);
+}
+
+.pop-btn {
+  border: 2.5px solid var(--pop-ink);
+  box-shadow: 4px 4px 0 var(--pop-ink);
+  transition: transform 110ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 110ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 110ms ease;
+}
+
+.pop-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--pop-ink);
+}
+
+.pop-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--pop-ink);
+}
+
+/* Subtle Ben-Day Comic Halftone Strip */
+.pop-halftone-yellow {
+  background-color: var(--pop-yellow);
+  background-image: radial-gradient(rgba(230, 36, 41, 0.2) 1.5px, transparent 1.5px);
+  background-size: 9px 9px;
+}
+
+.pop-halftone-white {
+  background-color: var(--pop-white);
+  background-image: radial-gradient(rgba(17, 17, 17, 0.08) 1.25px, transparent 1.25px);
+  background-size: 8px 8px;
+}
+
+.pop-halftone-red {
+  background-color: var(--pop-red);
+  background-image: radial-gradient(rgba(255, 225, 53, 0.24) 1.5px, transparent 1.5px);
+  background-size: 9px 9px;
+}
+
+/* Comic Pop-In Animation for In-Run Action Subtitles */
+@keyframes comicPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) skewX(-6deg) translateY(8px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.04) skewX(-6deg) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) skewX(-6deg) translateY(0);
+  }
+}
+
+.comic-callout-pop {
+  animation: comicPopIn 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Minimalist Comic Range Slider */
+input[type='range'].pop-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  background: #fffdf5;
+  border: 2px solid #111111;
+  outline: none;
+}
+
+input[type='range'].pop-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background: #e62429;
+  border: 2.5px solid #111111;
+  box-shadow: 2px 2px 0 #111111;
+  cursor: pointer;
+}
+
+input[type='range'].pop-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 0;
+  background: #e62429;
+  border: 2.5px solid #111111;
+  box-shadow: 2px 2px 0 #111111;
+  cursor: pointer;
+}
